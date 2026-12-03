@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.3"
+  version: "1.0.4"
 
 package:
   name: hatch-argparse-manpage
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/hatch-argparse-manpage/hatch_argparse_manpage-${{ version }}.tar.gz
-  sha256: 8d77ff8991e80195858561e885a2f5783c884542930986f10829dd23bd342a80
+  sha256: 91e2dfb565118251e2a4fbfc12bd4b9319659e23b413ec36a9bbdb3c238d680d
 
 build:
   number: 0
